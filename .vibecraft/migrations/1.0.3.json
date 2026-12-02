@@ -1,0 +1,7 @@
+{
+  "scripts": [
+    "typecheck",
+    "build"
+  ],
+  "description": "Advance static template version to 1.0.3."
+}
